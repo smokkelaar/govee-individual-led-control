@@ -1,5 +1,7 @@
 # Govee Individual LED Control
 
+> **Questions about this repository?** Join [Server of Smokkelaar](https://discord.gg/XTkCwmTa97) and use `#govee-lighting`. Dutch and English are welcome.
+
 [![Validate](https://github.com/smokkelaar/govee-individual-led-control/actions/workflows/validate.yml/badge.svg)](https://github.com/smokkelaar/govee-individual-led-control/actions/workflows/validate.yml)
 [![GitHub release](https://img.shields.io/github/v/release/smokkelaar/govee-individual-led-control)](https://github.com/smokkelaar/govee-individual-led-control/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
